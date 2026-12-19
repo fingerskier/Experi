@@ -1,0 +1,10 @@
+[Unit]
+Description=Trigger Experi when instructions.jsonl changes
+
+[Path]
+# Keep in sync with WorkingDirectory in experi.service:
+PathChanged=%h/Projects/AIlocal/Experi/instructions.jsonl
+Unit=experi.service
+
+[Install]
+WantedBy=default.target

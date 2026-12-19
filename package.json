@@ -1,0 +1,32 @@
+{
+  "name": "experi-agent",
+  "version": "0.1.0",
+  "description": "Independent queue-driven research agent runner with first-class agy, claude, and codex CLI support",
+  "license": "MIT",
+  "bin": {
+    "experi": "bin/experi.js",
+    "experi-agent": "bin/experi.js"
+  },
+  "files": [
+    "bin/",
+    "src/**/*.py",
+    "examples/",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "research",
+    "agy",
+    "claude",
+    "codex",
+    "jsonl",
+    "cron"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "PYTHONPATH=src python3 -m unittest discover -s tests -v"
+  }
+}

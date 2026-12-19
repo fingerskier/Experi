@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "experi"
+version = "0.1.0"
+description = "Independent queue-driven research agent runner with first-class agy CLI support"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+agy-sdk = ["google-antigravity"]
+
+[project.scripts]
+experi = "experi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
